@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio El lenguaje HTML - David Cornejo</title>
+</head>
+<body>
+    <h1>Películas de Marvel</h1>
+
+    <ul>
+        <li><a href="#f1">Fase 1</a></li>
+        <li><a href="#f2">Fase 2</a></li>
+        <li><a href="#f3">Fase 3</a></li>
+    </ul>
+
+    <h2 id="f1">Fase 1</h2>
+
+    <h3>Iron Man (2008)</h3>
+    <p>Dirigida por Jon Favreau, protagonizada por Robert Downey Jr.</p>
+
+    <h3>The Incredible Hulk (2008)</h3>
+    <p>Dirigida por Lois Leterrier, protagonizada por Edward Norton.</p>
+
+    <h2 id="f2">Fase 2</h2>
+
+    <h3>Thor: The Dark World (2013)</h3>
+    <p>Dirigida por Alan Taylor, protagonizada por Chris Hemsworth.</p>
+
+    <h3>Guardians of the Galaxy (2014)</h3>
+    <p>Dirigida por James Gunn, protagonizada por Chris Pratt.</p>
+
+    <h2 id="f3">Fase 3</h2>
+
+    <h3>Captain America: Civil War (2016)</h3>
+    <p>Dirigida por Anthony y Joe Russo, protagonizada por Chris Evans.</p>
+
+    <h2>Infinity War</h2>
+
+    <h3>Infinity War (2018)</h3>
+    <p>Dirigida por Anthony y Joe Russo, protagonizada por el elenco de todo marvel.</p>
+
+    <img alt="Poster Avengers: Infinity War" src="https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2018/04/avengers_infinity_war_joe_anthony_russo.jpg" width="560" height="315">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/6ZfuNTqbHE8?si=dV8hdvnn4NUYIvl8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <h2>Personajes</h2>
+    <table>
+        <tr>
+            <th>Nombre</th>
+            <th>Edad</th>
+        </tr>
+        <tr>
+            <td>Iron Man</td>
+            <td>50</td>
+        </tr>
+        <tr>
+            <td>Capitan America</td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td>Thor</td>
+            <td>40</td>
+        </tr>
+    </table>
+
+    <h2>Suscribete</h2>
+    <form action="/procesar-formulario" method="post">
+        <div>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" required>
+        </div>
+
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Ingrese su email" required>
+        </div>
+
+        <div>
+            <label for="mensaje">Mensaje:</label>
+            <textarea></textarea>
+        </div>
+        
+        <div>
+            <button type="submit">Enviar</button>
+        </div>
+    </form>
+</body>
+</html>
